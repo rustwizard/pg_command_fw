@@ -4,7 +4,7 @@
    "description": "A PostgreSQL security extension that enforces a configurable DDL/utility command firewall. Uses the ProcessUtility hook to intercept TRUNCATE, DROP TABLE, ALTER SYSTEM, LOAD, and COPY commands, and the post-parse analyze hook to block pg_read_file/pg_read_binary_file/pg_stat_file calls. Supports per-category GUC flags, superuser bypass, per-role blocklists, production schema scoping, audit logging, and custom error hints.",
    "version": "0.1.0",
    "maintainer": "RustWizard <rustwizard.0@gmail.com>",
-   "license": "bsd",
+   "license": "LicenseRef-MITNC-1.0",
    "provides": {
       "pg_command_fw": {
          "abstract": "DDL/utility command firewall via ProcessUtility and post-parse analyze hooks",
