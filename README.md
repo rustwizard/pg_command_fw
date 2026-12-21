@@ -166,3 +166,9 @@ SET pg_command_fw.enabled = off;
 TRUNCATE big_table;
 SET pg_command_fw.enabled = on;
 ```
+
+## License
+
+The original source code is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). This is a source-available license, not OSI-approved open source.
+
+Third-party dependencies and files retain their respective licenses.

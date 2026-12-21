@@ -3,7 +3,7 @@ name = "pg_command_fw"
 version = "0.1.0"
 edition = "2021"
 description = "PostgreSQL extension that enforces a configurable DDL/utility command firewall via ProcessUtility hook"
-license = "BSD-3-Clause"
+license-file = "LICENSE"
 keywords = ["postgresql", "pgrx", "security", "ddl", "firewall"]
 categories = ["database"]
 
